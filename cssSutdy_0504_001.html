@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Css 레이아웃 _0504(float)</title>
+ /<!-- 외부스타일시트 연결 -->
+    <link rel="stylesheet" href="css/style_0504_001.css">
+</head>
+<body>
+<header>
+    <h1> css 레이아웃_ float</h1>
+    <p>기본태그 요소들의 블럭요소,인라인요소를 강제로 세로 또는 가로로 변경하는 
+      속성</p>
+    <h2>display 속성</h2>
+    <p>기본요소들의 레이아웃 방식을 강제로 변경하거나 티가나게 할때 사용하는 혹성</p>
+    
+</header>
+<main>
+    <ul>
+        <li>black : div, h2, p 등 강제로 아래로 정렬되고있는 <br> 속성명 - 가장
+        완전한 성향의 태그를 만들어 css 모든것을 설정할수있음</li>
+        <li> inline : span, a, i, b, sttond 등 옆으로 나란히 
+            줄지어 나타나는 태그의 기본값으로 완전한 성향이 없어 
+        widht, height, padding, text-indent등 일부 css는 적용할수 없다 </li>
+        <li> line-block: img, input등 가로로 줄이어 나타나고 사이즈가 처음부터 정해져 있는 태그들의 기본값 이며,
+            css를 blcok 처럼 사용하기 위해 변환시킨다. 
+        </li>
+        <li> none: 요소를 감춤 , 이때 요소의 크기를 유지하지 않고 웹접근성에서도 보일수 없다. </li>
+        <ll> flex: 자손자에 영향을 주며, 부모는 특별한 성질이 없고
+            자손자를 가로정렬 또는 위치정렬등을 표기한다 <br>
+            본은은 diplay와 같다
+        </ll>
+    
+    </ul>
+    
+    <h2>float </h2>
+    <ul>
+        <li>ldft : 요소를 왼쪽으로 플로트, 왼쪽에서 부터 
+            오른쪽으로 쌓이는구조
+        </li>
+        <li> right :요소를 오른쪽으로 플로트, 오른쪽에서 왼쪽으로 쌓이는
+            구조 
+        </li>
+        <li> none: 플로트 하제상태, 일반문서 흐름을 따라감</li>
+    </ul>
+    
+    
+    <em>단독사용시 불완전해서 단독사용하지 않음</em>
+    <h2>clear 속성 </h2>
+    <p>flat속성 사용시 여백의 공간생겼을때 
+        침투하지 않게 사용하는 속성 left,right , none
+        으로사용
+    </p> 
+    <h2>전통박식 - 가로정렬하기</h2>
+    <p>부모자에 가상요소를 만들어주고 내부에 설정값을
+        작성한다. 
+    </p>
+    
+    <div>
+        작성법
+        부모: after { content; ''; display: black; clear: both} <br>
+     자긱요소 {float: left/right;
+    width: 사이즈 작성}
+    </div>
+    
+    
+    <h2>현대방식 - 가로정렬</h2>
+    <p>flex방식 - 부모자에 flex를 선언한후 자손자는 특별한 설정이 없ㅎ어오된다. <br>
+        단 부모자는 컨테이너라 하고 잔손자는 아이템 명칭을 하며
+        라고값 정렬값 등을 부모자에게 명령을 내려 설정한다.
+    </p>
+    
+</main>
+
+
+
+<article>
+    <hr>
+    <div class="ex001">
+    <div class="box1"> <p>block에시 보기</p>
+    <p>black -자손자</p>
+    
+    </div>
+    <div class="box2">inline에서보기</div>
+    <div class="box3"> line-block에서 보기 </div>
+    <div class="box4"> none예시보기 </div>
+    <div class="box5">
+        <p>flex 예시보기</p>
+        <p>flex-자손자 </p>
+    </div>
+    </div>
+    
+    <div class="ex002">
+    <div class="box1">
+        <p><img src="https://picsum.photos/300/200" alt="랜덤이미지" ></p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nam ipsam id nostrum numquam ut possimus et dolores nesciunt reiciendis nihil asperiores sit, soluta, blanditiis impedit similique quisquam minus ab.</p>
+    </div>
+    <div class="box2">
+     <p><img src="img/airplan.jpeg" alt="랜덤이미지" width="300" ></p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nam ipsam id nostrum numquam ut possimus et dolores nesciunt reiciendis nihil asperiores sit, soluta, blanditiis impedit similique quisquam minus ab.</p>
+    
+    </div>
+    </div><hr>
+    
+    <em> float로 띄어놓은 상태 - 어떻게 변화되는지 텍스트를 통해 
+        확인바람
+    </em>
+    
+    
+    <div class="ex003"> <p>after 정렬방식</p>
+        <div class="box1">
+            <p>박스1</p>
+            <p>박스2</p>
+            <p>박스3</p>
+        </div>
+        <div class="box2">
+            <ul>
+                <li><a href="">menu1</a></li>
+                <li>menu2</li>
+                <li>menu3</li>
+                <li>menu4</li>
+                <li>menu5</li>
+            </ul>
+        </div>
+    </div><hr>
+    
+    <div class="ex004">
+    <p> flex 예시</p>
+    <div class="box1">
+        <ul>
+            <li>menu1</li>
+            <li>menu2</li>
+            <li>menu3</li>
+            <li>menu4</li>
+        </ul>
+    </div>
+    
+    </div>
+    
+</article>
+
+
+</body>
+</html>
