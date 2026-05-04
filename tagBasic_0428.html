@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>태그 기초학습 _0428</title>
+</head>
+<body>
+    <h1>태그기초학습</h1>
+    <h2>이미지태그 - img</h2>
+    <p>img를 불러오기 위해 사용하는 태그로 싱글태그로 사용되며 
+        속성값을 통해 <br>이미지 주소를 링크, 크기를 변경, 등 다향한 옵션을 
+        설정할수 있다
+    </p>  
+    <ul>
+       <li><strong>sec</strong> : <b>필수 속성</b> - 이미지 경로를 주소로 표현한다! </li>
+       <ul>
+          <li>경로의 위치는 <b>확장자명이 필수</b> 입니다</li>
+          <li>jpg/jpeg : 사진, 풍경 - 압축이 뛰어나 용량이 작음 <sup>(선명)</sup>
+          </li>
+          <li>gif : 움짤, 이모티콘 - 용량이 큼 </li>
+          <li><strong>png</strong> : 로고, 아이콘 - 배경이 투명합니다. </li>
+          <li> svg : 그림(백터이미지) - 웹용 백터이미지, 좌표값으로 표기 - 
+            <br><b>아무리 키워도 안깨짐</b></li>
+            <li>webo: 용량최적화 이미지, 포토샵 구버전에서 열리지도 않고 
+         저장도 안됩니다 포토샵 23.2 이상부터 구글플러그인을 설치해서 저장 <br>
+         <b>변환사이트에서 적용가능 </b>
+         <a href="https://cloudconvert.com" target="_blank">https://cloudconvert.com  </a>
+            </li>
+       </ul>
+       <br><li>alt - 필수 속성 - 댜체 택스트 : 이미지를 읽을수 없을때 텍스트로 대체됨</li>
+       <li>width : 가로값 설정 - 단위는 px 이며 생략함</li>
+       <li>heigth : 세로값설정 - 단위는 px 이며 생략함(가로값 설정시 auto로 설정되며
+        비율에 맞게 들어감)
+       </li>
+       <li>title : 마우스 툴팁 - 마우스 가 올라갓을때 설명글 </li>
+    </ul>
+
+    <p>예시</p>
+    <em>외부주소연결</em><br>
+    <img src="https://cdn.news.hidoc.co.kr/news/photo/202510/54269_85301_4238.jpg" 
+    alt="사과이미지" width="150" title="외부주소연결"> <br>
+    <em>내부 주소연결 </em><br>
+    <img src="img/apple .jpg" alt="사과이미지2" width="150" title="내부이미지 연결">
+    
+    <!-- /표시는 폴더를 들어가서의 의미이며 
+     이전폴더에서 나가서 작성할경우
+     ../ 폴더이름/파일이름, 확장자로 표기한다 --> 
+
+     <br><h2>공간태그</h2>
+<h3>div 태그</h3>
+<p>disisin의 약자로 분할 , 분배이라는 뜻으료 표현되는 빈블럭 박스요소</p>
+<p>블럭요소의 성질로 자동줄바꿈 외에 다른성질 없음 </p>
+<h3> span 태그</h3>
+<p>span 이라는 듯은 범위 폭,이라는 뜻으로 표현되는 
+    빈 인라인 요소
+</p>
+<p>안러안 요소의 성질로 블럭내부에 사용하며 <b>다른성질없음</b></p>
+<hr>
+<h2>테이블테그 - table</h2>
+<p>표를 만드는 태그, 엑셀처럼 행과 열로 이루어진 태그 </p>
+<ul><li>행 - tr 태그 - 가로줄의 개념으로 
+    요소를 담지핞음</li>
+    <li>열 - td 태그 - 몇개를 쓰느냐가 열의 갯수를 정함<br>
+        윗쪽과 아랫쪽이 다를 경우 비어있는 공간이 생길수잇음
+    </li>
+</ul>
+<strong>테이블 내부 태그정리</strong>
+<table border="1">
+<thead>
+    <tr>
+        <th>태그종류</th>
+        <!-- head 둘오거눈  td 역할-->
+         <th>역할설명</th>
+    </tr>
+</thead>
+<tbody>
+<tr>
+    <td>table</td>
+    <td>표 전체를 감싸는 컨테이너</td>
+</tr>
+<tr>
+    <td>theead(생략가능)</td>
+    <td>표의 머리행 (제목행묶음)</td>
+</tr>
+<tr>
+    <td>tbody(생략가능)</td>
+    <td>표의 본문행이예유</td>
+</tr>
+<tr>
+    <td> tfoot(생략가능) </td>
+    <td>표에 마지막 줄을 담는 영역<br>
+        합계등 통계를 나타낼때를 제외하고 잘사용하지 않음
+    </td>
+</tr>
+
+<!-- capiong 표의제목 -->
+<tr>
+    <td>caption</td>
+    <td>표의 제목 - tr안에 들어가지 않고 table 태그 바로 아래 <br>작성: 표의 좌우 
+        가운데 정렬
+    </td>
+</tr>
+
+<tr>
+    <td>th</td>
+    <td>제목셀로 td를 대체해서 thead 에 들어감<br>
+    특징: 볼드체, 가운데 정렬</td>
+</tr>
+<tr> 
+    <td>tr</td>
+     <td>가로중을 생성하는 행 구조</td></tr>
+   
+<tr>
+    <td>td</td>
+    <td>데이터 셀로 실제 내용이 들어가는 칸</td>
+</tr>
+<tr>
+    <td>속성 : colspan = "숫자"
+    </td>
+    <td>가로병합 - td 태극 내부에 속성으로 사용 숫자는 병할할 갯수의 td수를 작성</td>
+</tr>
+<tr><td>속성 : rowsapn =  "숫자"
+<td>새로병합 - td 태극 내부에 속성으로 사용 숫자는 병할할 갯수의 td수를 작성</td>
+</td></tr>
+</tbody>
+</table>
+
+<hr>
+<p>예시</p>
+<table border="1">
+<caption> 선물용과가정용 상품구성</caption>
+<thead>
+    <tr>
+        <th>옹도</th>
+        <th>중량</th>
+        <th>갯수</th>
+        <th>가격</th>
+    </tr>
+</thead>
+<tbody>
+<tr>
+    <td rowspan="2">선물용</td>
+    <td>3kg</td>
+    <td>11~16과</td>
+    <td>35,000원</td>
+</tr>
+<tr>
+    <td>5kg</td>
+    <td>18~26과</td>
+    <td>52,000원</td>
+</tr>
+</tbody>
+</table><br>
+<p>예시2</p>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th colspan="6">한국의차</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="6"><b>뿌리차</b></td>
+          <td>인삼차</td>
+          <td rowspan="9"><b>과일차</b></td>
+          <td>수정과</td>
+          <td rowspan="5"><b>잎차</b></td>
+          <td>뽕잎차</td>
+        </tr>
+        <tr>
+            <td>당귀차</td>
+            <td>유자차</td>
+            <td>감잎차</td>
+        </tr>
+        <tr>
+            <td>생강차</td>
+           <td>구기자차</td>
+           <td> 솔잎차</td>
+        </tr>
+        <tr>
+            <td> 칡차</td>
+            <td> 대추차</td>
+            <td>국화차</td>
+        </tr>
+        <tr>
+            <td>둥글레차</td>
+            <td>오미자차</td>
+            <td>이슬차</td>
+        </tr>
+        <tr><td>마차</td>
+        <td>매실차
+            <td rowspan="4"><b>기타</b></td>
+            <td>두중차</td>
+        </td>
+        <tr>
+            <td rowspan="3"><b>곡물차</b></td>
+        <td>보리차</td>
+        <td>모과차</td>
+        <td>명지버섯차
+        </td>
+        </tr>
+        <tr>
+            <td>옥수수차</td>
+            <td>산수유차</td>
+            <td>귤강차</td>
+        </tr>
+        <tr>
+            <td>현미차</td>
+            <td>행자차</td>
+            <td>쌍화차</td>
+        </tr>
+    </tbody>
+</table>
+<hr>
+
+<!--연습란--> 
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRROy6fWuzseZptM88M1B6gfTWcb3nq2t5Xmg&s" 
+alt="150" title="에스턴마틴 db9">
+<br>
+ 연습하자~~
+ <table border="1">
+    <thead>
+        <tr>
+            <th colspan="6">일식</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="4"><b>라멘</b></td>
+            <td>돈코츠라멘</td>
+            <td rowspan="4"><b>우동</b></td>
+            <td>붓카게우동</td>
+            <td rowspan="2"><b>돈까스</b></td>
+            <td>안심돈까스</td>
+        </tr>
+        <tr><td>카라이라멘</td>
+        <td>마제우동</td>
+        <td>등심돈까스</td>
+        </tr>
+        <tr>
+            <td> 미소라멘</td>
+            <td>자루우동</td>
+            <td rowspan="2"><b>오꼬노미야끼</b></td>
+            <td>오사카식</td>
+        </tr>
+        <tr>
+            <td>쯔유라멘</td>
+            <td>사바우동</td>
+            <td>히로시마식</td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

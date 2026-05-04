@@ -1,0 +1,95 @@
+/* 백그라운드 예시 만들기  */
+#ex1 {width: 100;
+    height:1080px; 
+background-color: aquamarine;} 
+
+/* 후손자 정의로 ex1 안에 모든 div 설정하기 */
+
+#ex div {width: 50%;
+height: calc(1080px / 3);}
+
+/* 다이렉트 클래스 불러서 지정하기 */
+
+.bg1 {
+    background-image: url(../img/apple.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #fff;
+    background-position: center;
+    height: 300px; /* 높이 추가 */
+}
+
+.bg2 {
+    background-image: url(../img/bg1.png);
+    background-size: 50px;
+    background-repeat: repeat-x;
+    height: 100px; /* 높이 추가 */
+}
+
+.bg3 {
+    background-image: url(../img/bg2.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    height: 600px;
+}
+
+
+/* 스트라이프 만들기 */
+#ex2 {
+    width: 100%;
+    height: 800px;
+    background-color: burlywood;
+}
+/*자손자정의로 설정*/
+#ex2>div {width: 80%;
+height: 300px;
+}
+/* 가로스프라이프 만들기
+작성원리 
+1. 배경색을 지정한다
+2. 그라디언트로 지정되는 형태 
+3.반복현태 지정~
+*/
+
+.st1 {
+    background-color: #fff;
+    background-image: linear-gradient(0deg,#000 50%, transparent 50%);
+background-size: 20px 20px;
+}
+
+
+.st2 {
+    background-color: #fff;
+    background-image: linear-gradient(90deg,lightblue 50%, lightpink 50%);
+background-size: 20px 20px;
+}
+/* 연습란*/
+
+#jin {width: 100%;
+height: calc(1080px / 3); }
+
+.hun1 {
+    background-image: url(../img/peach.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #fff;
+    background-position: center;
+    height: 300px; /* 높이 추가 */
+}
+
+.hun2 {
+    background-image: url(../img/ui.png);
+    background-size: 50px;
+    background-repeat: repeat-x;
+    height: 100px; /* 높이 추가 */
+}
+
+.hun3 {
+    background-image: url(../img/jeju2.jpeg);
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    height: 600px;
+}
+

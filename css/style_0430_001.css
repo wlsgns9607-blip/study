@@ -1,0 +1,23 @@
+/* h1태그 배경색 바꾸기 */
+h1 {background-color: aquamarine;} 
+
+/* 전체테그설정 */
+* {font-size: 20px;}
+/* 태그 선택자 설정  */
+td {color: brown;}
+/* 클래스 선택자 설정 */
+.name {background-color: aquamarine;}  
+/* 아이디선택자 설정 */ 
+#name {background-color: pink;}
+/* 하위선택자 */
+tr.name {background-color: bisque;} 
+/* 후손선택자 */
+table span {color: darkgray;}
+span {color: red;} 
+/* 자손선택자 */
+table>thead>tr>th>span {background-color: blue;}
+#jin {background-color: gold;}
+.back {background-color: aqua;}
+
+strong {color: red}
+.get {background-color: darkkhaki;}

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css 학습 - 박스의 크기와 여백</title>
+    <!-- 외부스타일시트 연결 -->
+     <link rel="stylesheet" href="css/style_0501_002.css">
+</head>
+<body>
+    <header>
+        <h1>박스의 크기와 여백 </h1>
+    <p>요소의 내용을 중심으로 사이즈를 선택하고 
+        내부여백,선, 외부여백등을 표현한다.  </p>
+    </header>
+<section>
+    
+    <h2>단위설명</h2>
+    <ul>
+        <li>px : 웹의 기본단위, 모니터의 해상도의 따라 
+            달라질수 있음 
+        </li>
+        <li> <b>%</b> :화면기준으로 변동되는 값 , 화면의 해상도가 100% 기본!
+        <br>veiwport 에 반응</li>
+    <li>vw: viewwidth 의 약자 %와 동일하되 비율 기준 </li>
+        <li> vh : viewheight 의 약자 . 화면기준으로 높이를 맞출때 사용 합니다 
+    </li>
+        <li> em : 1em = 16px = 100% 100% 단위를 단순설정 하는 구조<br>
+        알파벳 m의 사이즈가 기준이되는 크기</li>
+        <li>rem :  rootem의 약자 - 부모의기준에 맞춘 em의사이즈 </li>
+    <li>emtopx 사이트에서 변환값 확인하기 <a href="https://emtopx.com/" target="_blank"> 
+     사이트로 바로가기~</a>
+    </li>
+    </ul>
+</section>
+<section>
+    
+    <h3> witdh -가로값</h3>
+    <p>사이즈는 기본 가지고 잇는 성질값을 기본으로 하며
+        블럭의 경우 100% 가 기본값 ,inkube의 경우 요소의 내용
+        값을 기본값으로 변동된다!
+    </p>
+    <h3>height- 높이값</h3>
+    <p>요소의 내용에 따라 변동값으로 설정되며 높이를
+ 지정시 요소의 내용이 더 많을경우화면밖으로 나가게 되
+다음요소와 겹쳐 지거나 속성명 overfiow로 가릴수도 잇다!
+    </p>
+</section>
+<h3>padding - 네부 여백 </h3>
+<p> 박스의 공간값을 표현하며 각 방향을 독립적을 지정할수있어
+    top,bottom,left,right로 지정한다. <br>
+    
+</p><br>
+<ul>
+    <li>padding: 10px [사방에 동시지정]</li>
+    <li> padding: 10px 20px (사ㅏㅇ하-10px , 좌우 -20px)</li>
+    <li>padding: 10px 20px 30px (상*10px, 좌우 -20px, 하30px )</li>
+    <li>padding: 10px 20px 30px 10px (위쪽부터 시계방향 위,오,아래,욍))</li>
+   <li>padding-top / padding-left/ padding-right / padding-bottom </li>
+
+
+</ul>
+
+
+<h3>border -외곽선</h3>
+<p>요소의 외곽선을 표기할때 사용 <br>
+작성법: border: 선의 굵기 선의 색깔 선의 스타일 
+(순서상관없음 하나도빠지면 안됨)  <br>
+각자 작성가능 - border- color /border--width /
+border- style</p>
+<p> border- radius 둥근 사각형
+5px, 50px 등 숫자로 기재하되 가로값 또는 세로값 중 큰 값의 절반값이상을 넘지 않는다. <br>   
+작성법 : border-radius: 20px (4군대 모두 적용) , 10 20px (상하, 좌우), 4군대 (왼쪽위 시계방향) <br>
+border-top-left-radius : 10px (왼쪽 상단만 적용) <br>
+border-radius : 50px/20px (가로로 더 완만한 곡선형태 ) 
+</p>
+
+<h3>margin- 외부여백 </h3>
+<p>요소와 요소의 사이를 벌려주는 스타일 <br>
+작성법은 pading 과 같음 </p>
+
+
+
+<div class="box3">
+    <h2>border 예제/ margin예제 </h2>
+<ul>
+    <li>boder예제1</li>
+    <li>boder예제2</li>
+    <li>boder예제3</li>
+    <li>boder예제4</li>
+    <li>boder예제5</li>
+    <li>boder예제6</li>
+    <li>boder예제7</li>
+    <li>boder예제8</li>
+    <li>boder예제9</li>
+    <li>boder예제10</li>
+</ul>
+
+
+</div>
+
+
+
+
+<div class="box2">
+<h2>padding 예제 </h2><br>
+<p>버튼</p>
+ <div> 
+    <span>카드내용</span> 
+    <img src="img/peach.png" alt="" width="150">
+ </div>
+ <nav> 메뉴항목 </nav>
+
+</div>
+
+<div id="box1">
+<h3>예시 </h3>
+<ul>
+    <li>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas soluta optio ab porro quisquam numquam, repellat provident minus nisi nesciunt accusamus hic ut voluptate ad obcaecati ipsum esse quod. Quos!</li>
+    <li> Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque unde, dolores autem odio nostrum velit laborum animi distinctio voluptas eaque? Error laborum voluptatum amet molestiae cumque nulla id sequi explicabo.</li>
+</ul>
+
+</div>
+
+
+
+
+</body>
+</html>

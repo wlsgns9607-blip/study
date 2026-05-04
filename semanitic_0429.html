@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시맨틱테그_0429</title>
+</head>
+<body>
+    <h1>시맨틱 태그란? </h1>
+    <p>의미론 적인 이라는 어원에서 시작되었으며 태그 자체의 이름을 가지고 있는 경우라 
+        사람과  컴퓨터도 한눈에 알아볼수 있게 만들어진 태그 </p>
+<em>시맨틱 태그를 사용하는 좋은이유</em>
+<ul>
+    <li><span>SEO(검색최적화)</span> - 구글이 페이지구조를 잘 이해해서 검색순위가 상승! </li>
+    <li><span>웹 접근성</span> - 시각장애인 (스크린리더) 가 내용을 올바르게 읽음</li>
+    <li> <span>협업효율</span> - 다른개발자가 코드를 보년 바로파악 가능</li>
+    <li><span>유지보수</span> - 나중에 수정할때 부분인지를 바로 할수 있음 </li>
+    <li><span>크롤러 친화적</span> - sns 공유시 미리 보기 등을 쉽게 제작할수있음</li> 
+</ul>
+<table border="1">
+    <caption>주요시탠틱 태그종류</caption>
+    <thead>
+        <tr>
+            <th> 태그이름 </th>
+            <th> 역할 </th>
+            <th> 비유 </th>
+        </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>header</td>
+        <td> 페이지/ 색션의 상단영역</td>
+        <td> 책의 표지 / 머릿말</td>
+      </tr>
+      <tr>
+        <td> nav </td>
+        <td> <b>메뉴, 네비게이션</b> 링크 묶음</td>
+        <td> 목차 </td>
+      </tr>
+      <tr>
+        <td>main</td>
+        <td>페이지의 <b>핵심</b> 본문 (페이지당 1번사용) </td>
+        <td><sapn>책의 본문</sapn> </td>
+      </tr>
+      <tr>
+        <td>section  </td>
+        <td> 주제별로 묶인 콘텐츠 영역 </td>
+        <td> 책의 각 챕터</td>
+      </tr>
+       <tr>
+        <td> article</td>
+        <td> 독립적으로 연결된 컨텐츠 </td>
+        <td> 신문기사 1건</td>
+      </tr>
+      <tr>
+        <td> aside</td>
+        <td>본문과 관련있는 사이드영역</td>
+        <td> 사이드바 </td>
+      </tr>
+      <tr>
+        <td>footer</td>
+        <td>페이지의/ 색션의 하단영역</td>
+        <td>책이나 문단의 맺음말 </td>
+      </tr>
+      <tr><td colspan="3"> <strong>기타 구조태그</strong></td></tr>
+      <tr>
+        <td> figure</td>
+        <td>이미지와 설명을 묶는 컨테이너</td>
+        <td> 사진첨부기사</td>
+      </tr>
+      <tr>
+        <td>figcaption</td>
+        <td> figure 안에 설명 텍스트</td>
+        <td> 사진설명또는 제목</td>
+      </tr>
+      <tr>
+        <td>details </td>
+        <td> 클릭하면 펼쳐지는 구간</td>
+        <td> 드롭다운 방식의 구조 </td>
+      </tr>
+      <tr>
+        <td>sumart</td>
+        <td> details 의 제목부분</td>
+        <td>포스트잇 </td>
+      </tr>
+    
+    </tbody>
+</table>
+<br>
+<p>예제</p>
+<em>시맨틱 태그 이전 방식</em>
+<div id="header">
+    <div id="nav">
+     <ul>
+        <li>menu 1</li>
+        <li>menu 2</li>
+        <li>menu 3</li>
+        <li>menu 4</li>
+     </ul>
+</div>
+
+</div>
+
+<div id="main"> 
+    <div class="section1">
+        <h2>애국가 1 절</h2>
+        <p>동해물과 백두산이 마르고 닮도록 하느님이 보우하사<br>
+        우리나라만세</p>
+        <div class="imgbox">
+            <img src="" alt="">
+            <p>이미지 제목</p>
+        </div>
+    </div>
+    <div class="section2">
+        <h2>애국가 2 절</h2>
+        <p>남산위</p>
+         <div class="imgbox">
+            <img src="" alt="">
+            <p>이미지 제목</p>
+        </div>
+    </div>
+    <div class="section3">
+        <h2>애국가 3 절</h2>
+        <p>가을하늘 공활한대 높고구름없이 </p>
+         <div class="imgbox">
+            <img src="" alt="">
+            <p>이미지 제목</p>
+        </div>
+    </div>
+    <div class="section4">
+        <h2>애국가 4 절</h2>
+        <p> 이기상과</p>
+         <div class="imgbox">
+            <img src="" alt="">
+            <p>이미지 제목</p>
+        </div>
+    </div>
+</div>
+<div id="footer">
+<div class="copyright">
+     <p> <small>Jinhun. 2026. &copy; All Rights Reserved.</small> </p>
+
+</div>
+</div>
+
+<hr>
+<em>시맨틱태그방식</em>
+
+<header id="header">
+      <nav id="nav">
+     <ul>
+        <li>menu 1</li>
+        <li>menu 2</li>
+        <li>menu 3</li>
+        <li>menu 4</li>
+     </ul>
+      </nav>
+
+</header>
+
+<!-- emmet 작성법 main#main>section, section$4>h2 -->
+
+<main id="main"> 
+    <section class="section1">
+        <h2>애국가 1 절</h2>
+        <article>동해물과 백두산이 마르고 닮도록 하느님이 보우하사<br>
+        우리나라만세</article>
+        <figure class="imgbox">
+            <img src="" alt="">
+            <figcaption>이미지 제목</figcaption>
+        </figure>
+    </section>
+    <section class="section2">
+        <h2>애국가 2 절</h2>
+        <article>남산위</article>
+         <figure class="imgbox">
+            <img src="" alt="">
+            <figcaption>이미지 제목</figcaption>
+        </figure>
+    </section>
+    <section class="section3">
+        <h2>애국가 3 절</h2>
+        <article>가을하늘 공활한대 높고구름없이 </article>
+         <figure class="imgbox">
+            <img src="" alt="">
+            <figcaptio>이미지 제목</figcaptio>
+        </figure>
+    </section>
+    <section class="section4">
+        <h2>애국가 4 절</h2>
+        <article> 이기상과</article>
+         <figure class="imgbox">
+            <img src="" alt="">
+            <figcaptio>이미지 제목</figcaptio>
+        </figure>
+    </section>
+</main>
+<footer id="footer">
+<div class="copyright">
+     <p> <small>Jinhun. 2026. &copy; All Rights Reserved.</small> </p>
+
+</div>
+</footer>
+
+</body>
+</html>

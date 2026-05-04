@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css학습_백그라운드 </title> 
+    <!-- 외부스타일 시트연결  -->
+<link rel="stylesheet" href="css/style_0501_001.css">
+
+
+</head>
+<body>
+<header>
+        <h1> css 학습 - 백그라운드 </h1>
+        <p>배경 이미지나 <span >컬러</span>를 삽입하는 내용으로 한번에 작성하거나 
+        훤하는 속성을 하난씩 작성하기도 한다. 
+        </p>
+</header>
+
+<section>
+    <table border="1">
+    <thead>
+        <tr>
+            <th>속성명</th>
+            <th>속성설명</th>
+        </tr>
+    </thead>
+    
+    <tr>
+        <td>background-color</td>
+        <td>배경색을 표현한다 색상이름 핵사코드, rgb, rgba 로작성한다</td>
+    </tr>
+    <tr>
+        <td>backgroud-image</td>
+        <td> 배경이미지를 삽입하거나, 스트라이프 패넡을 만들때 사용 <br>
+        작섭법: url('이미지경로'), 이때 이미지는 원본사이즈로 들어가며 공간 보다  이미작 작을경우
+    반복패턴으로 보여지고, 공간보다 이미지가 클 경우 이미지는 짤려서 보인다~ </td>
+    </tr>
+    <tr>
+        <td>background-repeat</td>
+        <td>
+        <ul>
+            <li>no-repeat: 반복을 허용하지 않음(이미지가 한장만 보임)</li>
+            <li> repeat : 무한반복 , 왼쪽 상단을 기준으로 오른쪽방향, 아래쪽 방향으로 반복</li>
+            <li> repat-x : 가로방향 반복</li>
+            <li>repet-y : 세로방향 반복</li>
+        </ul>    
+        </td>
+    </tr>
+    <tr>
+        <td>backgroud-attachmnt</td>
+        <td>
+            <ul>
+            <li> scroll: 기본값(화면과 동일하게 스크롤됨)</li>
+            <li> fixed: 배경이미지는 고정되고 내용만 스크롤됨 <br> 이때
+                배경이미지는 확면크기 와 동일하게 작성하시는게 좋음!
+            </li>
+        </ul>
+    </td>
+    </tr>
+    <tr>
+        <td>background-position</td>
+        <td> 이미지의 위치를 조정 <br>
+        px 등 숫자로 지정하거나, left, center 같은 위치값으로도 조정가능 <br>
+        top, bottom 으로 상하위치 조정, px 로 지정시 왼쪽상단에서 부터 수치로 이동 <br>
+        작성법: background- position: 100px 100px (오른쪽으로 100px 이동, 아랫쪽으로 100px 이동)
+        rught bottm (오른쪽하단으로 위치 조정 )
+        </td>
+    </tr>
+    <tr>
+        <td>background-size</td>
+        <td>
+    <ul>
+        <li>$ 또는 px로 원하는 사이즈로 제작가능<br>
+        기로값 기분 100% 로 선정시 세로값은 auto로 자동지정 가로값 세로값 모두 설장할수있으며
+    왜곡된 사이즈로 가능</li>
+        <li> <ins>cover</ins>: 공간을 높이또는 폭 에맞게 이미지를 확장해서 전체를 꽉채움 
+            빈공간보이지 않고 배경이미지는 잘려 보일수도있습니다~ 
+        </li>
+        <li> <ins>contain</ins> : 공간안에 이미지를 가로값 또는 세로값 기준으로 전체가 오이게 함, 빈공간이 보이게 함</li>
+    </ul>
+    </td>
+    </tr>
+    <tr>
+        <td>backgrond</td>
+        <td> 위의 내용을 한번에 작성가능 순서상관 없어유!
+            <br> 작성법 : background repatx-x red url('이미지,jpg') center 
+        </td>
+    </tr>
+    </table>
+</section>
+<article>
+    <div id="ex1">
+        <h2>예시</h2>
+        <div class="bg1"></div>
+        <div class="bg2"></div>
+        <div class="bg3"></div>
+    </div>
+    <div id="ex2">
+     <h2> 스트라이프 예시 </h2>
+     <div class="st1">가로스트라이프
+    
+
+     </div>
+     <div class="st2">세로스프라이프 
+     </div>
+    </div>
+    <div id="jin">
+        <h3>연습</h3>
+        <div class="hun1"> </div>
+        <div class="hun2"> </div>
+        <div class="hun3"> </div>
+    </div>   
+</article>
+
+</body>
+</html>

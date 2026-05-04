@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>from태그 _ 0429</title>
+</head>
+<body>
+    <h1>from 태그란</h1>
+    <p>사용자에게 정보를 입력받아 서버로 전송하는 컨테이너 <br>
+        로그인, 회원가입, 검색창 , 설문지등에 사용
+    </p>
+ <!-- <form action=""></form> -->
+  <em>주요속석</em>
+  <ul>
+    <li> <span>acition </span>- 데이터를 보낼 서버주소</li>
+    <li> <span>method</span> - 전송방식</li>
+    <ul>
+        <li><b>get</b> - 직접 전송(당근마켓) </li>
+        <li><b>post</b> - 숨겨서 전송 </li>
+    </ul>
+  </ul>
+<br>
+
+<form action="" method="">
+    <input type="text">
+    <input type="submit" value="확인">
+</form>
+
+<hr> 
+<!-- method 에 get을 쓸경우 화면은 새로고침처럼 움직이고 
+ pst로 쓸경우 에러가 작동한다. 지금현재 작성할 필요는 없으며
+ 비워두길 원한다.  -->
+
+ <em>입력태그 종류</em>
+ <p>input 태그가 가장 많이 쓰이는 태그이며, tyoe 속성으로 다른모양을 만든다~ </p>
+
+ <table border="1">
+    <thead>
+        <tr>
+            <th>태그이름</th>
+            <th>용도 </th>
+        </tr>
+        <tbody>
+            <tr>
+                <td>  from </td>
+                <td> 전체 폼 컨테이너 / <b>from 내부에 모든 입력태그가 들어가야 함</b></td>
+            </tr>
+            <tr>
+                <td> input</td>
+                <td> 1줄 입력창 (type 속성으로 다양하게표현 ) </td>
+            </tr>
+            <tr>
+                <td>taxtarea</td>
+                <td> 여러줄 입력 / 메로 , 특이사항 같은 구조작성시 사용</td>
+            </tr>
+            <tr>
+                <td>select</td>
+                <td> 드롭다운 목록 </td>
+            </tr>
+            <tr>
+                <td>option </td>
+                <td> 드롭다운 항목 ~</td>
+            </tr>
+            <tr>
+                <td>button</td>
+                <td> 빈버튼 성격이 없음, </td>
+            </tr>
+            <tr>
+                <td>lavel</td>
+                <td> 입력창 이름표</td>
+            </tr>
+            <tr>
+                <td>fieldset</td>
+                <td> 입력그룹 묶기</td>
+            </tr>
+            <tr>
+                <td>legend</td>
+                <td>fieldset 제목 </td>
+            </tr>
+        </tbody>
+    </thead>
+ </table>
+<hr>
+
+ <em>inout속성</em>
+ <br>
+ <table border="1">
+<thead>
+    <tr>
+        <th>속성</th>
+        <th>역할/모양</th>
+        <th> 예시 </th>
+    </tr>
+</thead>
+<tbody>
+ <tr>
+    <td> value</td>
+    <td> 기본값 설정/ 입력값</td>
+    <td> value= "입력데이터 값"</td>
+ </tr>
+<tr>
+    <td> autofocus</td>
+    <td> 페이지가 열리면 자동포커스(<b>폼에서 1회만사용</b>)</td>
+    <td> autofocus</td>
+</tr>
+<tr>
+    <td>maxlength</td>
+    <td> <ins>최대글자수 제한</ins></td>
+    <td>maclength= "10"</td>
+</tr>
+<tr>
+    <td>required</td>
+    <td> 필수항목</td>
+    <td> requiced </td>
+</tr>
+<tr>
+    <td>placeholder</td>
+    <td> 입력전에 안내 텍스트(입력되는순간 사라짐)</td>
+    <td>pkaceholder= "해당내용"</td> 
+</tr>
+ <tr>
+    <td>reaadonly</td>
+    <td> 읽기만 가능 수정불가 (value 값과 같이쓰임) </td>
+    <td>reaadonly</td>
+ </tr>
+ <tr><td colspan="3"> type 속성값 모음</td></tr>
+ <tr>
+    <td>text</td>
+    <td> 기본 Default :1줄 텍스트 </td>
+    <td> 예시 : 이름 , 아이디</td>
+ </tr>
+  <tr>
+    <td> password</td>
+    <td>**** 으초 처리</td>
+    <td> 바밀번호 설정</td>
+ </tr>
+  <tr>
+    <td> email</td>
+    <td> @ 서식이 없을경우 오류 </td>
+    <td> email 설정</td>
+ </tr>
+ <tr>
+    <td>url</td>
+    <td> url 형식으로 작성 <ins>http:// ....</ins> </td>
+    <td> 웹주소 입력창</td>
+ </tr>
+ <tr>
+    <td> number</td>
+    <td> 숫자기입 화살표로 <ins>버튼클릭</ins></td>
+    <td>추가속성 min = "최소값' mex= "최대값" step = "건너뛰기'</td>
+ </tr>
+ <tr>
+    <td>tel</td>
+    <td> 전화번호 입벽 010-1234-5678</td>
+    <td> 규칙입력: patten : 010 - [0~9]{4} - [0-9]{4}</td>
+ </tr>
+ <tr>
+    <td>search</td>
+    <td> 검색창 스타일 x 표시가 나타남</td>
+    <td> 검색할때 사용을합니다</td>
+ </tr>
+ <tr>
+    <td>color</td>
+    <td>컬러선택기</td>
+    <td> 브라우저마다 다름</td>
+ </tr>
+  <tr>
+    <td>submit</td>
+    <td>폼 제출버튼</td>
+    <td>전송버튼으로 사용, <br>모든정보에 오류가 없을시
+        전손된후 내용은 rest
+    </td>
+ </tr>
+   <tr>
+    <td>button</td>
+    <td>빈버튼, <sip>js</sip> 연결용 버튼</td>
+    <td> 클릭 이벤트  </td>
+ </tr>
+ <tr>
+    <td><b>checkbox</b></td>
+    <td> 사각형 체크박스 상자로 다수선택시 사용</td>
+    <td>욥션선택이나 구매사용</td>
+ </tr>
+  <tr>
+    <td>radio</td>
+    <td> 동그란 체크형 버튼으로 단일선택시 사용</td>
+    <td> 성변 체크시 사용, name 속성을 통일 </td>
+ </tr>
+ <tr>
+    <td> file</td>
+    <td> 펄더열기</td>
+    <td> 사진추가, 파일추가 ㅋ클릭시 내컴퓨터로 폴더가 열림 </td>
+ </tr>
+ <tr>
+    <td> reset</td>
+    <td> 모든내용삭제 저장되지않음</td>
+    <td> 다시쓰기, 취소</td>
+ </tr>
+ <tr>
+    <td>date,time,month,week, detetime--local</td>
+    <td> 날짜 추가 버튼, 컴퓨터에 떠있는 날짜를 기반으로합니다</td>
+    <td> 날짜,요일,월 년 다 각자나타냄</td>
+
+</tbody>
+ </table>
+
+ <hr>
+ <br>
+<fram action="taxt">
+    <input type="number" min="0" max="10"> 
+    <input type="submit" value="확인">
+    <input type="tel" pattern="010- [0-9]{4} - [0-9]{4}" placeholder="">
+    <input type="search">
+    <input type="color"><br>
+    <input type="button" value="버튼">  
+    <button>버튼</button>
+    <input type="checkbox" >
+ <input type="radio" name="gender" > 남성
+ <input type="radio" name="gender" > 여성
+ <input type="radio" name="class" > 영어
+ <input type="radio" name="class" > 음악
+ <input type="radio" name="class" > 미술
+ <input type="file">
+ <input type="submit" value="회원가입">
+ <input type="reset" value="다시쓰기">
+ <input type="datetime-local">
+</fram>  
+<hr>
+
+<div>
+   <h2>회원가입서</h2>
+   
+   <form action="" method="post">
+    <fieldset>
+          <!-- fieldset 의 제목 -->
+        <legend> 로그인</legend>
+ <!--  아이디 부분은 텍스트만 들어가므로 label  넝어서 작성 -->
+      <label for="id"> 아이디 </label>
+      <input type="text" id="id"> <br>
+       <label for="pw"> 비밀번호</label> 
+       <input type="password" id="pw"> <br>
+       <input type="submit" value="회원가입">
+       <input type="reset" value="다시쓰기">
+
+    </fieldset>
+   </form>
+</div>
+<br><hr><br>
+
+<div>
+<h2>검색창만들기</h2> 
+<br>
+<h3>구글검색창 만들기</h3>
+<form action="https://www.google.com/search?q"
+    method="get">
+<input type="text" name="q" placeholder="검색어를 입력하세요">
+<div>
+ <input type="submit" value=" Goolgle 검색">
+ <input type="reset" value="초기화">
+</div>
+</form>
+<br>
+</div>
+<h3>네이버 검색창만들기</h3>
+<form action="https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query" 
+method="get"> 
+    <input type="text" name="query" placeholder="검색어를 입력하세요">
+   <div>
+        <input type="submit" value="네이버 검색"">
+        <input type="reset" value="초기화">
+   </div>
+</form>
+<br>
+<h3>유튜브 검색창만들기</h3>
+<form action="https://www.youtube.com/results?search_query=" 
+method="get"> 
+    <input type="text" name="search_query" placeholder="검색어를 입력하세요">
+   <div>
+        <input type="submit" value="유튜브검색">
+        <input type="reset" value="초기화">
+   </div>
+  <select name="">
+    <option value="">
+        <option value=""></option>
+        <option value=""></option>
+    </option>
+  </select>
+</form>
+<label for="">
+ <textarea name="" id="" cols="10" rows="6" placeholder="메모를 작성하세요">
+
+ </textarea>
+</label>
+<br>
+
+
+</body>
+</html>

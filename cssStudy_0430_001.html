@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css 선택자학습_04.30</title>
+    <link rel="stylesheet" href="css/style_0430_001.css">
+
+    <!-- 외부스타일 시트연결방법  rel 부븐은 생략이가능, href 부븐은 경로연결이기때문에
+     필수구조!  작성법은 href="상세경로"    
+     * 사용 이유: 파일관리가 편하고 위치에 따라 우선순위를 선정할수있습니다-->
+
+
+<!--  내부스타일 시트연결 * 사용이유 : 단순작성도는 필수작성시 빠지지않게 하기 위함  -->
+
+     <style>
+       /* 스타일시트작성시작 */
+
+       .box1 {background-color: burlywood;}
+       h1 {background-color: darkorchid;}
+     </style>
+
+     <!-- 인라인 스타일시트 연결방법: 태그내부에 속성 처럼 작성한다. 작섭법 <p style=""
+  * 사용잉유 우선순위 항상 1순위로 페이지가 로 되면서 바로적용-->
+
+</head>
+
+<body>
+<h1>css 선택지 학습</h1>
+<p class="box1">선택자중 class / id 로 작성하는 방식을 <ins>기본</ins>으로 <br>
+학습하고 태그의 이름을 붙여 <span>스타일</span>을 입히는것이다. </p>
+<ul style="background-color: aqua;">
+    <li>class : 반복사용가능, <span>중첩사용가능</span> 사용법 <b>(.)</b> </li>
+    <li> id : 단일사용, <span>위치정보</span>를 의미로 포함 사용법 <b>(#)</b>  </li>
+</ul>
+
+<h2>선택자 종류와 사용법</h2>
+<table border="1">
+<thead>
+  <tr>
+    <th><span>선택자명</span></th>
+    <th>설명</th>
+    <th>예시</th>
+  </tr>
+</thead>
+
+<tbody>
+  <tr>
+    <td>*</td>
+    <td> <ins>전체선택자</ins> : html 내부에서 사용한 모든 태그를
+      콤마형식으로 나열하지 않고 한번에 보르는구조
+    </td>
+    <td> <strong>* {속성명: 속석값;}</strong></td>
+  </tr>
+  <tr>
+    <td class="get"> 태그선택자 </td>
+    <td>태그의 이름을 <span>직접불러서</span> 사용하며, 복수의 태그 사용시
+      코마(,)기재새서 사용하며 html 내부의 사용딘 같은이름의 태그는
+      모두적용
+    </td>
+    <td>태그이름 {속성명: 속성값; } <br> 다수
+    사용법: 대그이름 , 태그 이름 {속성명: 속성값;}</td>
+  </tr>
+  <tr>
+    <td class="name">클래스 선택자</td>
+    <td> 점(.) 을 먼저 찍고 <span>클래스</span>이름을 뒤에 작성해서
+  설정    </td>
+    <td>.클래스 이름{속성명: 속성값;} </td>
+  </tr>
+  <tr>
+    <td id="name">아이디선택자</td>
+    <td>샵 (#)을 먼저쓰고 <span>아이디이름을</span> 뒤에 작성 </td>
+    <td># 아이디 이름 {속성명: 속성값;} </td>
+  </tr>
+
+<tr class="name">
+    <td > 하위선택자</td>
+    <td>태그이름중 클래스 또는 아이디 이름을 가진 
+    요소만 <span>특정하게</span> 불러서 적용 </td>
+    <td> 태그이름.클래스이름 {속성명: 속성값;}</td>
+</tr>
+  <tr>
+    <td id="jin">후손선택자</td>
+    <td> 내부에 잇는 태그를 부를대 띄어쓰기를 해서 <span>불러</span> 사용</td>
+    <td> table td {속성명: 속성값;}</td>
+  </tr>
+  <tr>
+    <td class="back">자손선택자</td>
+    <td>다이렉스트로 순서를 모두다 지정해줘야함<br>
+    중간에 경로하나라도 빠지면 <span>설정안됨</span></td>
+    <td> table>tbody>tr>td>span {속성명: 속성값;}</td>
+  </tr>
+</tbody>
+
+</table>
+
+
+
+
+</body>
+</html>

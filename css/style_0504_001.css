@@ -1,0 +1,94 @@
+/* display 예시*/
+
+.ex001 {background-color: aquamarine;}
+
+/* div 볼더 설정*/
+
+.ex001 div{width:  200px;
+height: 150px;   
+border: 2px solid #000;
+}
+
+/* ex001 box설정 */
+
+.ex001 .box1 {display: block;}
+
+
+.ex001 .box2 {display: inline;}
+
+
+.ex001 .box3 {display: inline-block;}
+
+
+.ex001 .box4 {display: none;
+opacity: 0;
+}
+
+/* display:none일경우 공간업이 사라지고 
+opacity:0 일경우 display 가 가지고 잇는 공간
+은 유지한체 투명하게 안보인다 */
+
+
+.ex001 .box5 {display: flex;} 
+
+/* float예시*/
+
+
+.ex002 {background-color: darksalmon;}
+/*
+.ex002 .box1 {float: left;}
+.ex002 .box1 p {width: 300px;
+float: left;
+}
+
+.ex002 p {border: 2px solid  red}
+
+.ex002 .box2 {float: right; 
+float: right; 
+clear: both;
+}
+
+.ex002 .box2 p {width: 300px;
+float: right;
+}
+*/
+
+
+
+
+/* float를 진행하면 강제로 이동시키므로 
+공간값을 잃는다 */
+
+/* float를 단독으로 사용할 경우 부모의 공간이 없으므로 
+단독사용은 피한다 */
+
+.ex003 {
+    background-color: lawngreen;
+}
+
+/* 클래스명을 .box1으로 통일 */
+.ex003 .box1 {
+    background-color: darkgray;
+}
+
+/* 가상 요소 선택자도 .box1으로 수정 */
+.ex003 .box1::after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.ex003 .box1 p {float: left;}
+
+
+/* 메뉴 after 정렬하기*/
+.ex003 .box2 {background-color: blueviolet;}
+
+.ex003 .box2 ul {list-style:none}
+.ex003 .box2 ul::after {content: '';
+    display: block;
+    clear: both;
+}
+.ex003 .box2 ul li {float: left;
+padding: 0 10px;
+}

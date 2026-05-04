@@ -1,0 +1,81 @@
+/* 전체설정 */
+* {margin: 0;
+padding: 0;}
+
+
+
+
+/*가로세로 값 설정*/
+
+
+#box1 li:nth-last-child(1) {
+    width: 600px;
+    background-color: aquamarine; 
+    height: 50px; 
+}
+
+
+#box1 li:nth-last-child(2) {
+    width: 50px; 
+    background-color: lightcoral; /* 확인을 위해 색상 추가해봤습니다 */
+    height: 10vh; 
+
+}
+
+/* padding 예제 */
+
+.box2 p {
+    width: 120px; 
+    background-color: brown; 
+    padding: 10px 30px; 
+
+}
+
+.box2 div {width: 300px;
+background-color: cyan;
+}
+
+.box2 span {
+    background-color: blanchedalmond;
+width: 150px; display: inline-block;
+padding-left: 10px;
+box-sizing:  border-box;
+}
+
+
+/*  bprder 예제 */
+
+.box3 ul>li:nth-child(1) {border: 2px #000 solid
+    ;}
+
+.box3 ul>li:nth-child(2) {border-bottom: red 1px dashed; 
+padding-bottom: 10px;}
+
+.box3 ul li:nth-child(3) {border-top:  #000 5px dotted; 
+ margin-top: 10;}
+
+
+.box3 ul li:nth-child(4) {
+    /* 1. soild -> solid 수정 / 2. rgba 끝에 ) 추가 */
+    border: 4px solid rgba(0, 0, 0, 0.5); 
+    padding: 20px; 
+    background-color: red;
+}
+
+.box3 ul li:nth-child(5) {margin: 20px;
+background-color: red;} 
+
+.box3 ul li:nth-child(6) {border: 3px #AD5C71 solid;}
+.box3 ul li:nth-child(7) {border-bottom: #72BAA9 6px dashed;
+padding-bottom: 50px;}
+
+.box3 ul li:nth-child(8) { border: 5px soild rgba(0, 0, 0, 1);
+padding: 50px; 
+background-color: #5D1C6A;}
+
+.box3 ul li:nth-child(9) {margin: 30px;
+background-color: #F3BE7A;}
+
+.box3 ul li:nth-child(10) {border-bottom: 4px #003049 dashed;
+padding: 10px; 
+background-color: #5D1C6A;} 

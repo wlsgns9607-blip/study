@@ -1,0 +1,58 @@
+/*폰트설정테스트 */
+.box1 {background-color: antiquewhite;
+         font-family: "Nanum Brush Script", cursive;}
+/* 올바른방법 */
+.ex001 {font:bold 20px/1.8 '궁서',serif}
+/* 올바른방법을 풀어서작성 */
+.ex002 {font-weight: bold;
+        font-size: 20px;
+        line-height: 1.8;
+        font-family: '궁서',serif;}
+/* 잘못된방법 */
+.ex003 {font:italic'궁서'}
+/* 사이즈가 표기가 되지 않아서 나오지 않음 */
+
+/* 잘못된방법 */
+.ex004 {font: '궁서' bold 16px/1.8}
+/* 순서가 바뀌어서 서체가 맨앞으로 와서 나오지 않음 */
+
+
+/* text 설정 text-aline */
+
+.box2 {background-color: burlywood;}
+/* 후손자설정방식으로 li 설정하기 */
+.box2 li {width: 400px;
+        background-color: white;
+        margin: 10px;}
+/* 하위설정방식으로 li 하나씩 설정하기 */
+li.left {text-align: left;}
+li.right {text-align: right;}
+li.center {text-align: center;}
+li.justify {text-align: justify;}
+
+/* text 설정 - text-indent */
+.box3 {background-color: pink;}
+/* 자손자설정방식 설정 */
+.box3>ul>li:nth-child(1) {text-indent: 100px;}
+.box3>ul>li:nth-child(2) {text-indent: -100px;}
+
+/* text설정 - text-decoration */
+.box4 {background-color: lightgreen;}
+.box4>ul>li:nth-child(1) {text-decoration: overline;}
+.box4>ul>li:nth-child(2) {text-decoration:line-through;}
+.box4>ul>li:nth-child(3) {text-decoration:underline;}
+.box4 del {text-decoration: none;
+background-color: red;}
+/* .box4>ul>li>del */
+
+/* text설정 - letter-spacing 설정 */
+.box5  {background-color: lightblue;}
+/* 후손자설정방식 */
+.box5 li:first-child {letter-spacing: 50px;}
+.box5 li:last-child{letter-spacing: -5px;}
+
+/* text설정 - text-transform 설정 */
+.box6 {background-color: lightsalmon;}
+.box6 li:first-child {text-transform: uppercase;}
+.box6 li:nth-child(2) {text-transform: lowercase;}
+.box6 li:last-child {text-transform: capitalize;}
